@@ -25,12 +25,12 @@
     "db:reset": "supabase db reset"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "concurrently": "^10.0.7",
-    "supabase": "^3.2.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
+    "supabase": "^3.5.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
