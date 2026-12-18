@@ -11,6 +11,22 @@ de travail assisté par agents est décrit dans
 [`docs/agent-workflow.md`](./docs/agent-workflow.md), et des idées de démo
 automatisée sont dans [`docs/agent-demo-ideas.md`](./docs/agent-demo-ideas.md).
 
+## Captures d’écran
+
+Données fictives du mode démo.
+
+![Tableau de bord PeopleFlow : indicateurs d’équipe, accueil des nouvelles recrues et prochaines arrivées](docs/screenshots/dashboard.jpg)
+
+*Tableau de bord : indicateurs clés, parcours d’accueil en cours et prochaines arrivées.*
+
+![Annuaire des employés avec recherche, filtres par département et statut](docs/screenshots/employees.jpg)
+
+*Annuaire des employés : recherche, filtres par département et par statut.*
+
+![Suivi de l’accueil des nouvelles recrues avec la liste des étapes à compléter](docs/screenshots/onboarding.jpg)
+
+*Accueil des nouvelles recrues : parcours actifs et étapes partagées avec responsables et échéances.*
+
 ## Démarrage
 
 Prérequis : Node.js 22.12 ou plus récent et Docker Desktop pour la base locale
